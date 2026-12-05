@@ -15,7 +15,7 @@ dibuktikan ekuivalen lewat tabel kebenaran dan program Python.
 | C        | Mode sistem  | Aktif      | Nonaktif  |
 | F        | Alarm        | Berbunyi   | Diam      |
 
-- Ekspresi awal: `F = A·C + B·C + A·B·C` (4 gerbang)
+- Ekspresi awal: `F = A · C + B · C + A · B · C` (4 gerbang)
 - Setelah disederhanakan: `F = C·(A + B)` (2 gerbang)
 - Penghematan: 50% jumlah gerbang, tanpa mengubah perilaku sistem
 
