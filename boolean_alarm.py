@@ -27,7 +27,7 @@ def f_sederhana(a, b, c):
     return c and (a or b)
 
 def periksa_ekuivalen(fungsi_1, fungsi_2):
-    print("A B C | Awal | Sederhana")
+    print("A B C | Awal | Akhir")
     print("------+------+----------")
     sama = True
     for a, b, c in product([0, 1], repeat=3):
@@ -40,7 +40,7 @@ def periksa_ekuivalen(fungsi_1, fungsi_2):
 
 
 if __name__ == "__main__":
-    hasil = periksa_ekuivalen(f_awal, f_sederhana)
+    hasil = periksa_ekuivalen(f_awal, f_akhir)
     print()
     print("Kedua ekspresi ekuivalen?", "YA" if hasil else "TIDAK")
-    print("Jumlah gerbang: 4 (awal) -> 2 (sederhana), hemat 50%")
+    print("Jumlah gerbang: 4 (awal) -> 2 (akhir), hemat 50%")
